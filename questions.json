@@ -1,0 +1,160 @@
+{
+  "topics": [
+    {
+      "topic": "Work",
+      "questions": [
+        "What do you do?",
+        "Why did you choose to do that type of work?",
+        "Do you like your job?",
+        "Is it very interesting?",
+        "Do you miss being a student?",
+        "What technology do you use at work?",
+        "Who helps you the most at work?",
+        "Do you want to change to another job?"
+      ]
+    },
+    {
+      "topic": "Studies",
+      "questions": [
+        "What subject(s) are you studying?",
+        "Why did you choose to study that subject?",
+        "Do you like your subject?",
+        "Is it very interesting?",
+        "Do you prefer to study in the mornings or in the afternoons?",
+        "Are you looking forward to working?",
+        "What technology do you use when you study?",
+        "What work do you do?"
+      ]
+    },
+    {
+      "topic": "Home/Accommodation",
+      "questions": [
+        "Do you live in a house or a flat?",
+        "Can you describe the place where you live?",
+        "How long have you lived there?",
+        "What do you like most about living there?",
+        "What room does your family spend most of the time in?",
+        "Do you plan to live there for a long time?",
+        "What's the difference between where you are living now and where you lived in the past?",
+        "Are the transport facilities to your home very good?"
+      ]
+    },
+    {
+      "topic": "Hometown",
+      "questions": [
+        "What's the name of your hometown?",
+        "Is that a big city or a small place?",
+        "How long have you been living there?",
+        "Do you like your hometown?",
+        "What do you like most about your hometown?",
+        "Is there anything you dislike about it?",
+        "Do you think you will continue living there for a long time?",
+        "Please describe your hometown a little"
+      ]
+    },
+    {
+      "topic": "Music",
+      "questions": [
+        "What kind of music do you like to listen to?",
+        "When do you usually listen to music?",
+        "Have you ever been to a concert before?",
+        "Do you like to listen to live music?",
+        "When did you start listening to this type of music?",
+        "Where do you listen to music?",
+        "How do you feel when you listen to music?",
+        "Do you like listening to songs?"
+      ]
+    },
+    {
+      "topic": "Friends",
+      "questions": [
+        "Do you have many friends?",
+        "How often do you meet with your friends?",
+        "What do you usually do with your friends?",
+        "Do you prefer to have one or two close friends or a lot of friends?",
+        "How do you usually contact your friends?",
+        "Do you have any childhood friends?",
+        "What do you think makes good friends?",
+        "Do you think friendship is important?"
+      ]
+    },
+    {
+      "topic": "Sport",
+      "questions": [
+        "Do you like to watch sports on TV?",
+        "Do you play any sports?",
+        "Do you have a favourite sports star?",
+        "What kinds of sports are popular in your country?",
+        "What kinds of sports would you like to try in the future?",
+        "Do you want to attend Olympic Games?",
+        "Did you do sport when you were a child?",
+        "What sports do you like?"
+      ]
+    },
+    {
+      "topic": "Technology",
+      "questions": [
+        "What technology do you often use, computers or mobile phones?",
+        "What electronic devices have you bought lately?",
+        "Are there any technology devices you want to buy?",
+        "Is technology important in your life?",
+        "Is there any technology you don't like?",
+        "What do you think are the trends in technology today?",
+        "How has technology changed your life?",
+        "Do you think artificial intelligence will affect people's lives?"
+      ]
+    },
+    {
+      "topic": "Weather",
+      "questions": [
+        "What kind of weather do you like most?",
+        "What's your favourite season?",
+        "What kind of weather is typical in your hometown?",
+        "Do you prefer dry or wet weather?",
+        "Does the weather affect your mood?",
+        "Do you like rainy days?",
+        "What do you do on rainy days?",
+        "Does it rain much in your country?"
+      ]
+    },
+    {
+      "topic": "Food",
+      "questions": [
+        "What kind of food do you like to eat?",
+        "What kind of new food would you like to try?",
+        "Have you ever tried foreign food?",
+        "What kinds of foreign food are popular in your country?",
+        "Do you like to try new food?",
+        "What was your favourite food when you were a child?",
+        "Do you like cooking?",
+        "Who cooks in your family?"
+      ]
+    },
+    {
+      "topic": "Travel",
+      "questions": [
+        "Do you like travelling?",
+        "How often do you go travelling?",
+        "Where would you like to travel for a vacation?",
+        "Do you prefer travelling alone or with others?",
+        "Have you travelled to many places?",
+        "What place do you want to travel to in the future?",
+        "What was the last place you travelled to?",
+        "Do you like to travel by air?"
+      ]
+    },
+    {
+      "topic": "Reading",
+      "questions": [
+        "Do you like reading?",
+        "What kind of books do you read?",
+        "Do you read electronic books?",
+        "Do you read books related to your profession?",
+        "What did you like to read when you were a child?",
+        "Do you prefer reading at home or in other places?",
+        "How much time do you spend reading every day?",
+        "Where do you usually read?"
+      ]
+    }
+  ]
+}
